@@ -3,7 +3,7 @@
   "coloredImage": true,
   "removeBackground": false,
   "imageScale": 1.1,
-  "imageOffsetX": "10%",
+  "imageOffsetX": "0%",
   "imageOffsetY": "0%",
   "sections": [
     {
@@ -19,22 +19,20 @@
     {
       "fields": [
         { "key": "Languages", "value": "{{languages}}" },
-        { "key": "IDE", "value": "Cursor, VSCode, Neovim" }
+        { "key": "IDE", "value": "Cursor, VSCode, Jetbrains" }
       ]
     },
     {
       "fields": [
-        { "key": "Hobbies.Software", "value": "WebGL, WebGPU, AI/ML" },
-        { "key": "Hobbies.Hardware", "value": "Mechanical Keyboards" }
+        { "key": "Hobbies.Software", "value": "WebGL, WebGPU, AI/ML, rust" },
+        { "key": "Hobbies.Hardware", "value": "microcontrollers" }
       ]
     },
     {
       "title": "- Contact",
       "fields": [
-        { "key": "Email", "value": "jean.timex@gmail.com" },
-        { "key": "Website", "value": "https://github.com/jeantimex" },
-        { "key": "Twitter", "value": "{{twitter}}" },
-        { "key": "LeetCode", "value": "https://leetcode.com/u/jeantimex/" }
+        { "key": "Email", "value": "gkirrane22@gmail.com" },
+        { "key": "Website", "value": "https://github.com/bupfff" }
       ]
     }
   ],
