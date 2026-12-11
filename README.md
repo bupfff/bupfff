@@ -1,16 +1,10 @@
-## Hi there 👋
-
-<!--
-**bupfff/bupfff** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://github.com/jeantimex/neofetch-profile">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://neofetch-profile.vercel.app/api?username=[bupfff]&theme=github-dark">
+    <img alt="Neofetch Profile" src="https://neofetch-profile.vercel.app/api?username=[bupfff]&theme=github-light">
+  </picture>
+</a>
+{
+  "image": "https://example.com/pikachu.png",
+  "coloredImage": true
+}
