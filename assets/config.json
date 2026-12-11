@@ -18,7 +18,7 @@
     },
     {
       "fields": [
-        { "key": "Languages", "value": "{{languages}}" },
+        { "key": "Languages", "value": "C#, JS, Rust, Python, HTML" },
         { "key": "IDE", "value": "Cursor, VSCode, Jetbrains" }
       ]
     },
